@@ -1020,6 +1020,23 @@
             ],
             "timestamp": 1794957696,
             "md5": "1503756373494d105ca7aaadb9ccba64"
+        },
+        {
+            "version": "Preview 1.27.0.20",
+            "urls": [
+                "http://assets1.xboxlive.com/9/cfa29851-e28a-47d2-a208-8faeee7bf583/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.27.20.0.8b4108bb-d509-4581-bc76-dc5b348af82a/Microsoft.MinecraftWindowsBeta_1.27.20.0_x64__8wekyb3d8bbwe.msixvc",
+                "http://assets2.xboxlive.com/9/cfa29851-e28a-47d2-a208-8faeee7bf583/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.27.20.0.8b4108bb-d509-4581-bc76-dc5b348af82a/Microsoft.MinecraftWindowsBeta_1.27.20.0_x64__8wekyb3d8bbwe.msixvc",
+                "http://assets1.xboxlive.cn/9/cfa29851-e28a-47d2-a208-8faeee7bf583/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.27.20.0.8b4108bb-d509-4581-bc76-dc5b348af82a/Microsoft.MinecraftWindowsBeta_1.27.20.0_x64__8wekyb3d8bbwe.msixvc",
+                "http://d1.xboxlive.cn/9/cfa29851-e28a-47d2-a208-8faeee7bf583/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.27.20.0.8b4108bb-d509-4581-bc76-dc5b348af82a/Microsoft.MinecraftWindowsBeta_1.27.20.0_x64__8wekyb3d8bbwe.msixvc",
+                "http://d2.xboxlive.cn/9/cfa29851-e28a-47d2-a208-8faeee7bf583/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.27.20.0.8b4108bb-d509-4581-bc76-dc5b348af82a/Microsoft.MinecraftWindowsBeta_1.27.20.0_x64__8wekyb3d8bbwe.msixvc",
+                "http://xvcf1.xboxlive.com/9/cfa29851-e28a-47d2-a208-8faeee7bf583/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.27.20.0.8b4108bb-d509-4581-bc76-dc5b348af82a/Microsoft.MinecraftWindowsBeta_1.27.20.0_x64__8wekyb3d8bbwe.msixvc",
+                "http://xvcf2.xboxlive.com/9/cfa29851-e28a-47d2-a208-8faeee7bf583/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.27.20.0.8b4108bb-d509-4581-bc76-dc5b348af82a/Microsoft.MinecraftWindowsBeta_1.27.20.0_x64__8wekyb3d8bbwe.msixvc",
+                "http://d1.xboxlive.com/9/cfa29851-e28a-47d2-a208-8faeee7bf583/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.27.20.0.8b4108bb-d509-4581-bc76-dc5b348af82a/Microsoft.MinecraftWindowsBeta_1.27.20.0_x64__8wekyb3d8bbwe.msixvc",
+                "http://d2.xboxlive.com/9/cfa29851-e28a-47d2-a208-8faeee7bf583/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.27.20.0.8b4108bb-d509-4581-bc76-dc5b348af82a/Microsoft.MinecraftWindowsBeta_1.27.20.0_x64__8wekyb3d8bbwe.msixvc",
+                "http://assets2.xboxlive.cn/9/cfa29851-e28a-47d2-a208-8faeee7bf583/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.27.20.0.8b4108bb-d509-4581-bc76-dc5b348af82a/Microsoft.MinecraftWindowsBeta_1.27.20.0_x64__8wekyb3d8bbwe.msixvc"
+            ],
+            "timestamp": 1796318081,
+            "md5": "41be8265923572ca51d41d4a620242cd"
         }
     ],
     "releaseVersions": [
